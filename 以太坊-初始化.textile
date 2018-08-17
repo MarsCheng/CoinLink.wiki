@@ -1,8 +1,8 @@
 1、新建一个文件夹，用于存放区块数据,在geth同级目录新建一个
-mkdir data
+   mkdir data
 2、制定geth数据目录
-./geth --datadir data init genesis.json 
-说明：genesis.json就是存放创世块的文件配置
+    ./geth --datadir data init genesis.json 
+    说明：genesis.json就是存放创世块的文件配置
 3、启动区块链服务
 ./geth --datadir data --networkid 1108 console
 --networkid是表示此链的网络id为1108，以太坊的公网id是1；
