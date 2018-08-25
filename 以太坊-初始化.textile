@@ -7,6 +7,9 @@
 ./geth --datadir data --networkid 1108 console
 --networkid是表示此链的网络id为1108，以太坊的公网id是1；
 console表示进入js的控制台
+ ex:
+./geth --rpc --rpcaddr 127.0.0.1 --rpcport 8545 --datadir data --networkid 1108 console
+
 4、基本命令
 查看账户
 > eth.accounts
